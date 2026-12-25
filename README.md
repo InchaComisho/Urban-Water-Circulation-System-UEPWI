@@ -88,6 +88,11 @@ For a detailed breakdown, please see [docs/SAFETY_AND_LIMITATIONS.md](./docs/SAF
 - [docs/SAFETY_AND_LIMITATIONS.md](./docs/SAFETY_AND_LIMITATIONS.md) — Safety notes, limitations, and implementation challenges.
 - [docs/SEO_AND_LINKING.md](./docs/SEO_AND_LINKING.md) — SEO metadata and repository linking strategy.
 
+## Historical origin
+
+- [January 16, 2025 — The Origins of Natural Complementary Science](./docs/ORIGIN_2025-01-16.md)
+- [日本語版 / Japanese version](./docs/ORIGIN_2025-01-16_ja.md)
+
 ## Keywords
 
 Urban Eco-Pulsing Water Infrastructure, UEPWI, Urban Heat Island, Urban Heat Island Mitigation, Evaporative Cooling, Urban Water Circulation, Rainwater Harvesting, Dust Suppression, Pollen Mitigation, Particulate Matter, Urban Metabolism, Natural Complementary Science, Climate Adaptation, Sustainable Urban Infrastructure, Renewable Energy Integration, Greywater Reuse, Public Health, Urban Resilience
