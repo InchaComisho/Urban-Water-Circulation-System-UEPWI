@@ -88,6 +88,11 @@ UEPWIの実装には重大な課題が伴います。主な制限事項として
 - [docs/SAFETY_AND_LIMITATIONS.md](./docs/SAFETY_AND_LIMITATIONS_ja.md) — 安全上の注記、制限事項、実装課題。
 - [docs/SEO_AND_LINKING.md](./docs/SEO_AND_LINKING_ja.md) — SEOメタデータとリポジトリ連携戦略。
 
+## 構想の原点・回顧記録
+
+- [2025年1月16日 — 自然補完科学の原点](./docs/ORIGIN_2025-01-16_ja.md)
+- [English version](./docs/ORIGIN_2025-01-16.md)
+
 ## キーワード
 
 都市水循環システム, UEPWI, ヒートアイランド現象, ヒートアイランド対策, 気化熱冷却, 都市水循環, 雨水利用, 雨水貯留, 粉塵抑制, 花粉抑制, 都市代謝, 自然補完科学, 気候適応, 持続可能な都市インフラ, 再生可能エネルギー, 生活排水再利用, 公衆衛生, 都市レジリエンス
